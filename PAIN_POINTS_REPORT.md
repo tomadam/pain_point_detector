@@ -1,13 +1,13 @@
 # 🚀 全球建筑/土木行情与痛点探测报告
 
-> **生成时间**: 2026-12-04 11:56:41 (UTC)
+> **生成时间**: 2026-12-05 05:02:59 (UTC)
 
 # 🌍 国际平台 - Reddit
 ## 🏢 领域：土木工程 (r/CivilEngineering)
 ### r/CivilEngineering 本周无匹配内容
 
 ## 🏢 领域：建筑施工 (r/Construction)
-### [!] r/Construction 获取失败或为空
+### r/Construction 本周无匹配内容
 
 ## 🏢 领域：工程造价/估算 (r/QuantitySurveying)
 ### [!] r/QuantitySurveying 获取失败或为空
