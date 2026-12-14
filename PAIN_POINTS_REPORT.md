@@ -1,13 +1,13 @@
 # 🚀 全球建筑/土木行情与痛点探测报告
 
-> **生成时间**: 2026-12-13 10:41:05 (UTC)
+> **生成时间**: 2026-12-14 11:24:59 (UTC)
 
 # 🌍 国际平台 - Reddit
 ## 🏢 领域：土木工程 (r/CivilEngineering)
 ### r/CivilEngineering 本周无匹配内容
 
 ## 🏢 领域：建筑施工 (r/Construction)
-### [!] r/Construction 获取失败或为空
+### r/Construction 本周无匹配内容
 
 ## 🏢 领域：工程造价/估算 (r/QuantitySurveying)
 ### [!] r/QuantitySurveying 获取失败或为空
@@ -15,8 +15,7 @@
 
 # 🇨🇳 中国平台 - 知乎
 ### 知乎「建筑施工 难点」
-> ℹ️ 获取成功但未匹配到标题（未登录或改版视图）。
-> 🔗 [手动搜索链接](https://www.zhihu.com/search?q=%E5%BB%BA%E7%AD%91%E6%96%BD%E5%B7%A5%20%E9%9A%BE%E7%82%B9&type=content)
+> ⚠️ 浏览器抓取错误: Page.content: Unable to retrieve content because the page is navigating and changing the content.
 
 ### 知乎「土木工程 痛点」
 > ℹ️ 获取成功但未匹配到标题（未登录或改版视图）。
